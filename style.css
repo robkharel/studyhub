@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #111827, #312e81);
+    color: white;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 40px auto;
+}
+
+header,
+.stats,
+.form-section,
+.records-section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 44px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    background: #0f172a;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.card p {
+    color: #94a3b8;
+}
+
+.form-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr auto;
+    gap: 12px;
+}
+
+input,
+button {
+    height: 52px;
+    border: none;
+    border-radius: 14px;
+    padding: 0 16px;
+    font-size: 16px;
+}
+
+input {
+    background: #0f172a;
+    color: white;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.record-card {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 14px;
+    align-items: center;
+    background: #0f172a;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+.record-card h3 {
+    margin: 0;
+}
+
+.record-card p {
+    margin: 8px 0 0;
+    color: #94a3b8;
+}
+
+.grade-badge {
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-weight: bold;
+    background: #14532d;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.deadline-card {
+    background: #0f172a;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 10px;
+}
+
+.deadline-card h4 {
+    margin: 0;
+}
+
+.deadline-card p {
+    color: #94a3b8;
+    margin: 6px 0 0;
+}
+
+@media (max-width: 900px) {
+    .stats,
+    .form-section,
+    .record-card {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+}

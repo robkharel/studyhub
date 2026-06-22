@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<header>
+    <h1>StudyHub</h1>
+    <p>Academic productivity dashboard for students.</p>
+</header>
+
+<section class="stats">
+    <div class="card">
+        <h2 id="courseCount">0</h2>
+        <p>Courses</p>
+    </div>
+
+    <div class="card">
+        <h2 id="assignmentCount">0</h2>
+        <p>Assignments</p>
+    </div>
+
+    <div class="card">
+        <h2 id="gpaDisplay">0.00</h2>
+        <p>Current GPA</p>
+    </div>
+</section>
+
+<section class="form-section">
+    <input type="text" id="courseInput" placeholder="Course Name">
+    <input type="text" id="assignmentInput" placeholder="Assignment Name">
+    <input type="date" id="dueDateInput">
+    <input type="number" id="gradeInput" placeholder="Grade (0-100)">
+    <button id="addBtn">Add Record</button>
+</section>
+
+<section class="records-section">
+    <h2>Academic Records</h2>
+    <div id="records"></div>
+</section>
+
+<section class="records-section">
+    <h2>Upcoming Deadlines</h2>
+    <div id="deadlines"></div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
